@@ -1,6 +1,8 @@
 # Low Back 6-Pack: Seven Social Media Posts
 
-Written November 18, 2026, and updated November 19, 2026 with the holiday offer, for Therapeutic Connection Physical Therapy & Wellness (Carolyn Silan, PT). The posts are numbered in the order to publish them (see the [posting schedule](#posting-schedule)).
+Written November 18, 2026, and updated November 19 (holiday offer) and November 28 (links filled in, schedule moved), for Therapeutic Connection Physical Therapy & Wellness (Carolyn Silan, PT). The posts are numbered in the order to publish them (see the [posting schedule](#posting-schedule)).
+
+**To copy and paste:** use the plain-text version, [low-back-6-pack.txt](low-back-6-pack.txt). It has the same seven posts with no formatting symbols, so they paste cleanly into Facebook, Instagram and Substack. This .md file is the review version, with notes and sources.
 
 ## The offer
 
@@ -15,7 +17,7 @@ Written November 18, 2026, and updated November 19, 2026 with the holiday offer,
 
 Both packages focus on the low back, sacroiliac (SI) joints and pelvis, with hands-on care in person or self-care techniques in virtual sessions.
 
-Every post below says `[6-Pack link]` and `[Senior 6-Pack link]` where the links go. Paste the checkout links above (or short redirects, see [notes](#notes-to-maximize-conversion)). On Instagram, swap them for "Links in bio 👆".
+The checkout links are already filled in on every post. On Instagram, replace the two 👉 link lines with "Links in bio 👆".
 
 Every post carries the same holiday gift block (🎁 🔹 🌺 🎄) and closes with three calls to action: buy the 6-Pack, buy the Senior 6-Pack, or book the free 15-minute phone consult.
 
@@ -43,8 +45,8 @@ Every session gives you two things:
 📍 In person in Waikoloa Village, or virtual for Hawaiʻi and California residents
 📋 No referral needed, ever!
 
-👉 Grab your 6-Pack: [6-Pack link]
-👉 Senior 6-Pack, ages 65+ ($500): [Senior 6-Pack link]
+👉 Grab your 6-Pack: https://app.acuityscheduling.com/catalog.php?owner=31159046&action=addCart&clear=1&id=1923580
+👉 Senior 6-Pack, ages 65+ ($500): https://app.acuityscheduling.com/catalog.php?owner=31159046&action=addCart&clear=1&id=2165177
 📞 Want to talk story first? Call or text 808-289-0601 for a FREE 15-minute phone consult.
 
 Your Body Will Thank You!
@@ -57,15 +59,15 @@ Carolyn Silan, PT
 
 ## Post 2: The holiday plan (timely urgency)
 
-**Goal:** give people a reason to start now. Post this one before Thanksgiving (November 26) so the "sixth session lands right before New Year's" timing holds.
+**Goal:** give people a reason to start now, with the holidays and the new year coming up.
 **Visual idea:** you at the clinic with a suitcase, or a photo of a holiday table, with the text "6 sessions → 2027 moving well."
 
 ```text
-Holiday season on the Big Island means long flights to see ʻohana, heavy suitcases, hours on your feet in the kitchen, and a night or two on the guest-room mattress. ✈️🧳🦃
+Holiday season on the Big Island means long flights to see ʻohana, heavy suitcases, hours on your feet in the kitchen, and a night or two on the guest-room mattress. ✈️🧳🎄
 
 Head into it with a plan for your low back, or any body area that needs a little TLC. 🌺
 
-Start your 6-Pack this week. Book one session a week, and your sixth lands right before New Year's. You'll start 2027 moving well, with self-care skills you can take anywhere (even on the plane).
+Start your 6-Pack this week. Book one session a week, and your sixth lands in early January. You'll kick off 2027 moving well, with self-care skills you can take anywhere (even on the plane).
 
 🔹 Six one-on-one, 60-minute Silan System sessions with me
 
@@ -77,8 +79,8 @@ Start your 6-Pack this week. Book one session a week, and your sixth lands right
 📍 In person in Waikoloa Village, or virtual for Hawaiʻi and California residents
 📋 No referral needed, ever!
 
-👉 Grab your 6-Pack: [6-Pack link]
-👉 Senior 6-Pack, ages 65+ ($500): [Senior 6-Pack link]
+👉 Grab your 6-Pack: https://app.acuityscheduling.com/catalog.php?owner=31159046&action=addCart&clear=1&id=1923580
+👉 Senior 6-Pack, ages 65+ ($500): https://app.acuityscheduling.com/catalog.php?owner=31159046&action=addCart&clear=1&id=2165177
 📞 Call or text 808-289-0601 for a FREE 15-minute phone consult.
 
 Your Body Will Thank You!
@@ -112,8 +114,8 @@ In the Low Back 6-Pack, I evaluate and re-evaluate how your low back, SI joints 
 🌺 Seniors 65+ save an extra $100: 6 sessions for $500
 🎄 Now through December 19, swap "low back" for any body area that needs a little TLC before Christmas and the new year: neck, shoulders, hips, knees, feet... you choose!
 
-👉 Grab your 6-Pack: [6-Pack link]
-👉 Senior 6-Pack, ages 65+ ($500): [Senior 6-Pack link]
+👉 Grab your 6-Pack: https://app.acuityscheduling.com/catalog.php?owner=31159046&action=addCart&clear=1&id=1923580
+👉 Senior 6-Pack, ages 65+ ($500): https://app.acuityscheduling.com/catalog.php?owner=31159046&action=addCart&clear=1&id=2165177
 📞 Questions? Call or text 808-289-0601 for a FREE 15-minute phone consult.
 
 ⚠️ Numbness, weakness, bowel or bladder changes, or severe back pain that won't ease? Please see a physician right away.
@@ -150,8 +152,8 @@ My practice is right here on Paniolo Place in Waikoloa Village, and no referral 
 🌺 Seniors 65+ save an extra $100: 6 sessions for $500
 🎄 Now through December 19, swap "low back" for any body area that needs a little TLC before Christmas and the new year: neck, shoulders, hips, knees, feet... you choose!
 
-👉 Start your 6-Pack: [6-Pack link]
-👉 Senior 6-Pack, ages 65+ ($500): [Senior 6-Pack link]
+👉 Start your 6-Pack: https://app.acuityscheduling.com/catalog.php?owner=31159046&action=addCart&clear=1&id=1923580
+👉 Senior 6-Pack, ages 65+ ($500): https://app.acuityscheduling.com/catalog.php?owner=31159046&action=addCart&clear=1&id=2165177
 📞 Or call or text 808-289-0601 and let's talk story with a FREE 15-minute phone consult. 🤙
 
 Your Body Will Thank You!
@@ -186,8 +188,8 @@ That's the kind of care the Low Back 6-Pack delivers:
 
 📋 No referral needed, ever!
 
-👉 Grab your 6-Pack: [6-Pack link]
-👉 Senior 6-Pack, ages 65+ ($500): [Senior 6-Pack link]
+👉 Grab your 6-Pack: https://app.acuityscheduling.com/catalog.php?owner=31159046&action=addCart&clear=1&id=1923580
+👉 Senior 6-Pack, ages 65+ ($500): https://app.acuityscheduling.com/catalog.php?owner=31159046&action=addCart&clear=1&id=2165177
 📞 Call or text 808-289-0601 for a FREE 15-minute phone consult.
 
 Your Body Will Thank You!
@@ -221,8 +223,8 @@ Six 60-minute Silan System sessions with me, combining hands-on care with simple
 📍 In person in Waikoloa Village, or virtual for Hawaiʻi and California residents
 📋 No referral needed, ever!
 
-👉 Grab your 6-Pack: [6-Pack link]
-👉 Senior 6-Pack, ages 65+ ($500): [Senior 6-Pack link]
+👉 Grab your 6-Pack: https://app.acuityscheduling.com/catalog.php?owner=31159046&action=addCart&clear=1&id=1923580
+👉 Senior 6-Pack, ages 65+ ($500): https://app.acuityscheduling.com/catalog.php?owner=31159046&action=addCart&clear=1&id=2165177
 📞 Call or text 808-289-0601 for a FREE 15-minute phone consult.
 
 Your Body Will Thank You!
@@ -257,8 +259,8 @@ That's the heart of the Low Back 6-Pack: six one-on-one sessions to find what's 
 
 📋 No referral needed, ever!
 
-👉 Grab your 6-Pack: [6-Pack link]
-👉 Senior 6-Pack, ages 65+ ($500): [Senior 6-Pack link]
+👉 Grab your 6-Pack: https://app.acuityscheduling.com/catalog.php?owner=31159046&action=addCart&clear=1&id=1923580
+👉 Senior 6-Pack, ages 65+ ($500): https://app.acuityscheduling.com/catalog.php?owner=31159046&action=addCart&clear=1&id=2165177
 📞 Call or text 808-289-0601 for a FREE 15-minute phone consult.
 
 More client stories: TherapeuticConnection.com/testimonials
@@ -272,19 +274,18 @@ Your Body Will Thank You!
 
 ## Posting schedule
 
-Three posts a week (Monday, Wednesday, Friday) for about two weeks. All seven land inside the holiday window (November 19 through December 19), and the holiday post lands before Thanksgiving.
+Updated November 28: the first dates have passed, so this schedule starts Monday, November 30. If you've already posted some, skip those and keep the Monday, Wednesday, Friday rhythm. All seven land before the December 19 deadline.
 
 | Date | Post |
 |---|---|
-| Fri, Nov 20 | 1. The launch |
-| Mon, Nov 23 | 2. The holiday plan |
-| Wed, Nov 25 | 3. The MRI myth-buster |
-| Fri, Nov 27 | 4. Meet Carolyn |
-| Mon, Nov 30 | 5. What the guidelines say |
-| Wed, Dec 2 | 6. Everyday moments |
-| Fri, Dec 4 | 7. Client voices |
-
-If Post 2 goes up after Thanksgiving, change "your sixth lands right before New Year's" to "your sixth lands in early January." A "last chance" repost of Post 1 around December 16 to 18 would make good use of the December 19 deadline.
+| Mon, Nov 30 | 1. The launch |
+| Wed, Dec 2 | 2. The holiday plan |
+| Fri, Dec 4 | 3. The MRI myth-buster |
+| Mon, Dec 7 | 4. Meet Carolyn |
+| Wed, Dec 9 | 5. What the guidelines say |
+| Fri, Dec 11 | 6. Everyday moments |
+| Mon, Dec 14 | 7. Client voices |
+| Thu, Dec 17 | Last chance: repost Post 1 with "Only 2 days left!" as the first line |
 
 ## Notes to maximize conversion
 
